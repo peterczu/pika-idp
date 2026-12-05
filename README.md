@@ -195,10 +195,17 @@ pika-idp/
 │   ├── iam/
 │   ├── cloudwatch-logs/
 │   └── vpc-endpoints/
+├── docs/
+│   └── aws-deployment-checklist.md
+│
 │
 ├── .gitignore
 └── README.md
 ```
+
+## Documentation
+
+- [AWS Deployment Checklist](docs/aws-deployment-checklist.md) — AWS account preparation, security, OIDC, IAM, Terraform state, deployment and cost controls.
 
 ## Environment Separation
 
